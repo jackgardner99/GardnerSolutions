@@ -3,6 +3,20 @@ import SectionLink from "../SectionLink.jsx";
 const solid = { background: "var(--moss)", color: "#fff", border: "1.5px solid var(--moss)", marginTop: "auto" };
 const ghost = { marginTop: "auto" };
 
+const TESTIMONIALS = [
+  {
+    name: "Tony S.",
+    quote:
+      "The Gardner Solutions Grid Diagnostic was incredibly comprehensive, helpful and inspiring. They’ve built a system that is somehow deeply nuanced, while covering the entire scope of needs that any company experiences across many, if not all, fields. It made me feel excited about what my business has accomplished so far and clear about how I can improve. The 30, 60 and 90 day plan is essentially a step-by-step guide to grow the areas that are most important to my business right now. Making changes to the way things run can feel daunting, but this system made it feel very easy and manageable, and they made relevant suggestions that I could tackle right away. This system has helped major Fortune 500 companies as well as small businesses. I would highly recommend it to anyone looking to grow their business at any level!",
+  },
+  {
+    name: "Madeline A.",
+    company: "PLUEM Creative Collective",
+    quote:
+      "Working with Jack & Kadi at Gardner Solutions on PLUEM's business was an incredibly valuable experience. They took the time to really understand who we are, what we’re building, and what makes my business unique. The audit followed up by their Grid Diagnostic gave us a clear, thoughtful picture of where we are today and, more importantly, a practical roadmap for where to focus next. We especially appreciated how tailored their recommendations were to our business and our vision. The process helped us see both the opportunities ahead and the steps we can take to build a stronger foundation. We’re grateful for their insight, care, and support, and would happily recommend Gardner Solutions to other businesses looking for thoughtful, actionable guidance.",
+  },
+];
+
 export default function Packages() {
   return (
     <section id="packages">
@@ -31,6 +45,19 @@ export default function Packages() {
             <p className="pkg-pay">Credited in full toward any package.</p>
             <SectionLink id="contact" className="btn btn-solid">Book your Grid Diagnostic</SectionLink>
           </div>
+        </div>
+
+        <div className="testimonials" aria-label="What clients say about the Grid Diagnostic">
+          {TESTIMONIALS.map((t) => (
+            <figure className="testimonial reveal" key={t.name}>
+              <span className="eyebrow">Grid Diagnostic · client story</span>
+              <blockquote>“{t.quote}”</blockquote>
+              <figcaption>
+                <b>{t.name}</b>
+                {t.company && <span>{t.company}</span>}
+              </figcaption>
+            </figure>
+          ))}
         </div>
 
         <div className="pkg-grid">
