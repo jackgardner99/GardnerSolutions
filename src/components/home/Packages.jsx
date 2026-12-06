@@ -6,6 +6,7 @@ const ghost = { marginTop: "auto" };
 const TESTIMONIALS = [
   {
     name: "Tony S.",
+    company: "Artist Night",
     quote:
       "The Gardner Solutions Grid Diagnostic was incredibly comprehensive, helpful and inspiring. They’ve built a system that is somehow deeply nuanced, while covering the entire scope of needs that any company experiences across many, if not all, fields. It made me feel excited about what my business has accomplished so far and clear about how I can improve. The 30, 60 and 90 day plan is essentially a step-by-step guide to grow the areas that are most important to my business right now. Making changes to the way things run can feel daunting, but this system made it feel very easy and manageable, and they made relevant suggestions that I could tackle right away. This system has helped major Fortune 500 companies as well as small businesses. I would highly recommend it to anyone looking to grow their business at any level!",
   },
